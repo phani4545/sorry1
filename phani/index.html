@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>musukuni Accept chayee </title>
+
+<style>
+body{
+    background:#ffe6f0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    flex-direction:column;
+    font-family:Arial;
+    overflow:hidden;
+    margin:0;
+}
+h1{
+    color:#ff3366;
+    text-align:center;
+}
+p{
+    text-align:center;
+    padding:0 20px;
+}
+button{
+    padding:12px 20px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+#yes{
+    background:#4CAF50;
+    color:white;
+}
+#no{
+    background:#ff4444;
+    color:white;
+    position:absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h1> sorry</h1>
+<p>Sorry cheyppa gah muddi pauguludhi inko sari ala chesthey musukuni sorry accept chayee .</p>
+
+<button id="yes" onclick="forgive()">sare edavaku ok </button>
+<button id="no" ontouchstart="moveButton()">nenu cheyanu naku attitude</button>
+
+<script>
+function forgive(){
+    document.body.innerHTML="<h1 style='color:#ff3366;text-align:center;'>Thank you pullama naku theylusu ley </h1>";
+}
+
+function moveButton(){
+    let btn = document.getElementById("no");
+
+    let maxX = window.innerWidth - btn.offsetWidth;
+    let maxY = window.innerHeight - btn.offsetHeight;
+
+    let x = Math.random() * maxX;
+    let y = Math.random() * maxY;
+
+    btn.style.left = x + "px";
+    btn.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
